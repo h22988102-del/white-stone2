@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "whitestone",
+  "version": "${version}",
+  "name": "White Stone",
+  "description": "Adds the White Stone to Minecraft.",
+  "authors": ["Origin Craft"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.origincraft.whitestone.WhiteStone"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
